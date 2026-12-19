@@ -1,12 +1,12 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="banner-dark.svg">
-    <img src="banner-light.svg" alt="PSYberition: developer of Linux systems, Android apps, and games. build --dont-settle" width="100%">
+    <img src="banner-light.svg" alt="PSYberition: developer of Linux systems, Android apps, and software. build --dont-settle" width="100%">
   </picture>
 </p>
 
 > I'd rather build the app I want than settle for the current meta. I manage my own
-> Arch-based Linux distro, my own Android launcher, and when the game I want doesn't exist,
+> Arch-based Linux distro, my own Android launcher, and when the software I want doesn't exist,
 > I create it myself.
 
 Everything below is software I wanted and couldn't find, built my way.
@@ -27,7 +27,7 @@ Everything below is software I wanted and couldn't find, built my way.
 - **Build it myself.** When the tool I want doesn't exist, or what's out there doesn't fit, I
   write my own.
 - **Own the whole stack.** My own Arch-based Linux distro, my own Android launcher, and my own
-  games.
+  software.
 - **Care about the details.** Tests, CI and a documented release process on the projects I
   ship.
 
