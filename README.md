@@ -99,10 +99,10 @@ questions, and get a complete system that you can keep current without flashing 
 </tr>
 </table>
 
-### Games
+### Software
 
-When the game I want doesn't exist, I create it myself. My games are built in Godot 4 with
-GDScript and are in development.
+When the software I want doesn't exist, I create it myself. My software is built in Godot 4 with
+GDScript and is in development.
 
 <p align="center">
   <picture>
