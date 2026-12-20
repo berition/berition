@@ -6,7 +6,7 @@
       <stop offset="1" stop-color="#4493f8"/>
     </linearGradient>
     <clipPath id="reveal-name"><rect class="reveal reveal-name" x="131.97" y="546" width="351.2" height="66"/></clipPath>
-    <clipPath id="reveal-role"><rect class="reveal reveal-role" x="131.97" y="646" width="837.1" height="44"/></clipPath>
+    <clipPath id="reveal-role"><rect class="reveal reveal-role" x="131.97" y="646" width="896.1" height="44"/></clipPath>
     <clipPath id="reveal-motto"><rect class="reveal reveal-motto" x="131.97" y="692" width="320.4" height="44"/></clipPath>
   </defs>
   <style>
@@ -16,7 +16,7 @@
     @keyframes type-name { 0%, 2% { width: 0; } 4% { width: 29.3px; } 6% { width: 57.6px; } 8% { width: 85.9px; } 10% { width: 114.2px; } 12% { width: 142.4px; } 14% { width: 170.7px; } 16% { width: 199.0px; } 18% { width: 227.3px; } 20% { width: 255.6px; } 22% { width: 283.9px; } 24%, 96% { width: 351.2px; } 96.01%, 100% { width: 0; } }
 
     .reveal-role { animation: type-role 9s steps(1, end) infinite; }
-    @keyframes type-role { 0%, 27% { width: 0; } 27.704% { width: 15.8px; } 28.407% { width: 30.5px; } 29.111% { width: 45.3px; } 29.815% { width: 60.0px; } 30.519% { width: 74.8px; } 31.222% { width: 89.6px; } 31.926% { width: 104.3px; } 32.63% { width: 119.1px; } 33.333% { width: 133.8px; } 34.037% { width: 148.6px; } 34.741% { width: 163.4px; } 35.444% { width: 178.1px; } 36.148% { width: 192.9px; } 36.852% { width: 207.7px; } 37.556% { width: 222.4px; } 38.259% { width: 237.2px; } 38.963% { width: 251.9px; } 39.667% { width: 266.7px; } 40.37% { width: 281.5px; } 41.074% { width: 296.2px; } 41.778% { width: 311.0px; } 42.481% { width: 325.7px; } 43.185% { width: 340.5px; } 43.889% { width: 355.3px; } 44.593% { width: 370.0px; } 45.296% { width: 384.8px; } 46% { width: 399.5px; } 46.704% { width: 414.3px; } 47.407% { width: 429.1px; } 48.111% { width: 443.8px; } 48.815% { width: 458.6px; } 49.519% { width: 473.3px; } 50.222% { width: 488.1px; } 50.926% { width: 502.9px; } 51.63% { width: 517.6px; } 52.333% { width: 532.4px; } 53.037% { width: 547.1px; } 53.741% { width: 561.9px; } 54.444% { width: 576.7px; } 55.148% { width: 591.4px; } 55.852% { width: 606.2px; } 56.556% { width: 621.0px; } 57.259% { width: 635.7px; } 57.963% { width: 650.5px; } 58.667% { width: 665.2px; } 59.37% { width: 680.0px; } 60.074% { width: 694.8px; } 60.778% { width: 709.5px; } 61.481% { width: 724.3px; } 62.185% { width: 739.0px; } 62.889% { width: 753.8px; } 63.593% { width: 768.6px; } 64.296% { width: 783.3px; } 65%, 96% { width: 837.1px; } 96.01%, 100% { width: 0; } }
+    @keyframes type-role { 0%, 27% { width: 0; } 27.655% { width: 15.8px; } 28.31% { width: 30.5px; } 28.966% { width: 45.3px; } 29.621% { width: 60.0px; } 30.276% { width: 74.8px; } 30.931% { width: 89.6px; } 31.586% { width: 104.3px; } 32.241% { width: 119.1px; } 32.897% { width: 133.8px; } 33.552% { width: 148.6px; } 34.207% { width: 163.4px; } 34.862% { width: 178.1px; } 35.517% { width: 192.9px; } 36.172% { width: 207.7px; } 36.828% { width: 222.4px; } 37.483% { width: 237.2px; } 38.138% { width: 251.9px; } 38.793% { width: 266.7px; } 39.448% { width: 281.5px; } 40.103% { width: 296.2px; } 40.759% { width: 311.0px; } 41.414% { width: 325.7px; } 42.069% { width: 340.5px; } 42.724% { width: 355.3px; } 43.379% { width: 370.0px; } 44.034% { width: 384.8px; } 44.69% { width: 399.6px; } 45.345% { width: 414.3px; } 46% { width: 429.1px; } 46.655% { width: 443.8px; } 47.31% { width: 458.6px; } 47.966% { width: 473.4px; } 48.621% { width: 488.1px; } 49.276% { width: 502.9px; } 49.931% { width: 517.6px; } 50.586% { width: 532.4px; } 51.241% { width: 547.2px; } 51.897% { width: 561.9px; } 52.552% { width: 576.7px; } 53.207% { width: 591.4px; } 53.862% { width: 606.2px; } 54.517% { width: 621.0px; } 55.172% { width: 635.7px; } 55.828% { width: 650.5px; } 56.483% { width: 665.2px; } 57.138% { width: 680.0px; } 57.793% { width: 694.8px; } 58.448% { width: 709.5px; } 59.103% { width: 724.3px; } 59.759% { width: 739.1px; } 60.414% { width: 753.8px; } 61.069% { width: 768.6px; } 61.724% { width: 783.3px; } 62.379% { width: 798.1px; } 63.034% { width: 812.9px; } 63.69% { width: 827.6px; } 64.345% { width: 842.4px; } 65%, 96% { width: 896.1px; } 96.01%, 100% { width: 0; } }
 
     .reveal-motto { animation: type-motto 9s steps(1, end) infinite; }
     @keyframes type-motto { 0%, 68% { width: 0; } 68.842% { width: 15.8px; } 69.684% { width: 30.5px; } 70.526% { width: 45.3px; } 71.368% { width: 60.0px; } 72.211% { width: 74.8px; } 73.053% { width: 89.6px; } 73.895% { width: 104.3px; } 74.737% { width: 119.1px; } 75.579% { width: 133.8px; } 76.421% { width: 148.6px; } 77.263% { width: 163.4px; } 78.105% { width: 178.1px; } 78.947% { width: 192.9px; } 79.789% { width: 207.6px; } 80.632% { width: 222.4px; } 81.474% { width: 237.2px; } 82.316% { width: 251.9px; } 83.158% { width: 266.7px; } 84%, 96% { width: 320.4px; } 96.01%, 100% { width: 0; } }
@@ -36,60 +36,64 @@
       22% { transform: translate(418.9px, 604px); }
       24% { transform: translate(447.2px, 604px); }
       27% { transform: translate(132.0px, 686px); }
-      27.704% { transform: translate(150.7px, 686px); }
-      28.407% { transform: translate(165.4px, 686px); }
-      29.111% { transform: translate(180.2px, 686px); }
-      29.815% { transform: translate(194.9px, 686px); }
-      30.519% { transform: translate(209.7px, 686px); }
-      31.222% { transform: translate(224.5px, 686px); }
-      31.926% { transform: translate(239.2px, 686px); }
-      32.63% { transform: translate(254.0px, 686px); }
-      33.333% { transform: translate(268.7px, 686px); }
-      34.037% { transform: translate(283.5px, 686px); }
-      34.741% { transform: translate(298.3px, 686px); }
-      35.444% { transform: translate(313.0px, 686px); }
-      36.148% { transform: translate(327.8px, 686px); }
-      36.852% { transform: translate(342.6px, 686px); }
-      37.556% { transform: translate(357.3px, 686px); }
-      38.259% { transform: translate(372.1px, 686px); }
-      38.963% { transform: translate(386.8px, 686px); }
-      39.667% { transform: translate(401.6px, 686px); }
-      40.37% { transform: translate(416.4px, 686px); }
-      41.074% { transform: translate(431.1px, 686px); }
-      41.778% { transform: translate(445.9px, 686px); }
-      42.481% { transform: translate(460.6px, 686px); }
-      43.185% { transform: translate(475.4px, 686px); }
-      43.889% { transform: translate(490.2px, 686px); }
-      44.593% { transform: translate(504.9px, 686px); }
-      45.296% { transform: translate(519.7px, 686px); }
-      46% { transform: translate(534.4px, 686px); }
-      46.704% { transform: translate(549.2px, 686px); }
-      47.407% { transform: translate(564.0px, 686px); }
-      48.111% { transform: translate(578.7px, 686px); }
-      48.815% { transform: translate(593.5px, 686px); }
-      49.519% { transform: translate(608.2px, 686px); }
-      50.222% { transform: translate(623.0px, 686px); }
-      50.926% { transform: translate(637.8px, 686px); }
-      51.63% { transform: translate(652.5px, 686px); }
-      52.333% { transform: translate(667.3px, 686px); }
-      53.037% { transform: translate(682.0px, 686px); }
-      53.741% { transform: translate(696.8px, 686px); }
-      54.444% { transform: translate(711.6px, 686px); }
-      55.148% { transform: translate(726.3px, 686px); }
-      55.852% { transform: translate(741.1px, 686px); }
-      56.556% { transform: translate(755.9px, 686px); }
-      57.259% { transform: translate(770.6px, 686px); }
-      57.963% { transform: translate(785.4px, 686px); }
-      58.667% { transform: translate(800.1px, 686px); }
-      59.37% { transform: translate(814.9px, 686px); }
-      60.074% { transform: translate(829.7px, 686px); }
-      60.778% { transform: translate(844.4px, 686px); }
-      61.481% { transform: translate(859.2px, 686px); }
-      62.185% { transform: translate(873.9px, 686px); }
-      62.889% { transform: translate(888.7px, 686px); }
-      63.593% { transform: translate(903.5px, 686px); }
-      64.296% { transform: translate(918.2px, 686px); }
-      65% { transform: translate(933.0px, 686px); }
+      27.655% { transform: translate(150.7px, 686px); }
+      28.31% { transform: translate(165.4px, 686px); }
+      28.966% { transform: translate(180.2px, 686px); }
+      29.621% { transform: translate(194.9px, 686px); }
+      30.276% { transform: translate(209.7px, 686px); }
+      30.931% { transform: translate(224.5px, 686px); }
+      31.586% { transform: translate(239.2px, 686px); }
+      32.241% { transform: translate(254.0px, 686px); }
+      32.897% { transform: translate(268.8px, 686px); }
+      33.552% { transform: translate(283.5px, 686px); }
+      34.207% { transform: translate(298.3px, 686px); }
+      34.862% { transform: translate(313.0px, 686px); }
+      35.517% { transform: translate(327.8px, 686px); }
+      36.172% { transform: translate(342.6px, 686px); }
+      36.828% { transform: translate(357.3px, 686px); }
+      37.483% { transform: translate(372.1px, 686px); }
+      38.138% { transform: translate(386.8px, 686px); }
+      38.793% { transform: translate(401.6px, 686px); }
+      39.448% { transform: translate(416.4px, 686px); }
+      40.103% { transform: translate(431.1px, 686px); }
+      40.759% { transform: translate(445.9px, 686px); }
+      41.414% { transform: translate(460.6px, 686px); }
+      42.069% { transform: translate(475.4px, 686px); }
+      42.724% { transform: translate(490.2px, 686px); }
+      43.379% { transform: translate(504.9px, 686px); }
+      44.034% { transform: translate(519.7px, 686px); }
+      44.69% { transform: translate(534.4px, 686px); }
+      45.345% { transform: translate(549.2px, 686px); }
+      46% { transform: translate(564.0px, 686px); }
+      46.655% { transform: translate(578.7px, 686px); }
+      47.31% { transform: translate(593.5px, 686px); }
+      47.966% { transform: translate(608.3px, 686px); }
+      48.621% { transform: translate(623.0px, 686px); }
+      49.276% { transform: translate(637.8px, 686px); }
+      49.931% { transform: translate(652.5px, 686px); }
+      50.586% { transform: translate(667.3px, 686px); }
+      51.241% { transform: translate(682.1px, 686px); }
+      51.897% { transform: translate(696.8px, 686px); }
+      52.552% { transform: translate(711.6px, 686px); }
+      53.207% { transform: translate(726.3px, 686px); }
+      53.862% { transform: translate(741.1px, 686px); }
+      54.517% { transform: translate(755.9px, 686px); }
+      55.172% { transform: translate(770.6px, 686px); }
+      55.828% { transform: translate(785.4px, 686px); }
+      56.483% { transform: translate(800.1px, 686px); }
+      57.138% { transform: translate(814.9px, 686px); }
+      57.793% { transform: translate(829.7px, 686px); }
+      58.448% { transform: translate(844.4px, 686px); }
+      59.103% { transform: translate(859.2px, 686px); }
+      59.759% { transform: translate(874.0px, 686px); }
+      60.414% { transform: translate(888.7px, 686px); }
+      61.069% { transform: translate(903.5px, 686px); }
+      61.724% { transform: translate(918.2px, 686px); }
+      62.379% { transform: translate(933.0px, 686px); }
+      63.034% { transform: translate(947.8px, 686px); }
+      63.69% { transform: translate(962.5px, 686px); }
+      64.345% { transform: translate(977.3px, 686px); }
+      65% { transform: translate(992.0px, 686px); }
       68% { transform: translate(132.0px, 732px); }
       68.842% { transform: translate(150.7px, 732px); }
       69.684% { transform: translate(165.5px, 732px); }
@@ -181,7 +185,7 @@
     <text class="mono" x="131.97" y="600" font-size="46" font-weight="700" fill="#f0f6fc" textLength="311.2" lengthAdjust="spacingAndGlyphs">PSYberition</text>
   </g>
   <g clip-path="url(#reveal-role)">
-    <text class="mono" x="131.97" y="678" font-size="24" font-weight="400" fill="#f0f6fc" textLength="797.1" lengthAdjust="spacingAndGlyphs">Developer of Linux systems, Android apps, and software</text>
+    <text class="mono" x="131.97" y="678" font-size="24" font-weight="400" fill="#f0f6fc" textLength="856.1" lengthAdjust="spacingAndGlyphs">Developer of Linux systems, Android apps, and custom tools</text>
   </g>
   <g clip-path="url(#reveal-motto)">
     <text class="mono" x="131.97" y="724" font-size="24" font-weight="700" fill="#4493f8" textLength="280.4" lengthAdjust="spacingAndGlyphs">build --dont-settle</text>

@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="banner-dark.svg">
-    <img src="banner-light.svg" alt="PSYberition: developer of Linux systems, Android apps, and software. build --dont-settle" width="100%">
+    <img src="banner-light.svg" alt="PSYberition: developer of Linux systems, Android apps, and custom tools. build --dont-settle" width="100%">
   </picture>
 </p>
 
@@ -26,22 +26,22 @@ Everything below is software I wanted and couldn't find, built my way.
 
 - **Build it myself.** When the tool I want doesn't exist, or what's out there doesn't fit, I
   write my own.
-- **Own the whole stack.** My own Arch-based Linux distro, my own Android launcher, and my own
-  software.
+- **Own the whole stack.** My own Arch-based Linux distro, my own Android launcher, and whatever
+  else I need.
 - **Care about the details.** Tests, CI and a documented release process on the projects I
   ship.
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="demiarch-fetch-dark.svg">
-    <img src="demiarch-fetch-light.svg" alt="demiarch-fetch: psyberition@demiarch, demiArch, Arch Linux, Limine, btrfs, standard / tiling / none desktops, Hyprland, matugen, 0BSD, latest v0.1.19" width="100%">
+    <img src="demiarch-fetch-light.svg" alt="demiarch-fetch: psyberition@demiarch, demiArch, Arch Linux, Limine, btrfs, standard / tiling / none desktops, Hyprland, matugen, 0BSD" width="100%">
   </picture>
 </p>
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="arcessa-fetch-dark.svg">
-    <img src="arcessa-fetch-light.svg" alt="arcessa-fetch: psyberition@arcessa, Arcessa Launcher, Android 8.0+, Kotlin, Jetpack Compose (Material 3), about 1.5 MB, GPL-3.0, github / play / fdroid builds, latest v1.4.0" width="100%">
+    <img src="arcessa-fetch-light.svg" alt="arcessa-fetch: psyberition@arcessa, Arcessa Launcher, Android 8.0+, Kotlin, Jetpack Compose (Material 3), about 1.5 MB, GPL-3.0, github / play / fdroid builds" width="100%">
   </picture>
 </p>
 
@@ -73,7 +73,6 @@ or Spotify.
 
 - Free and open source (GPL-3.0), with no analytics or tracking.
 - About 1.5 MB installed. Kotlin and Jetpack Compose (Material 3), Android 8.0 or newer.
-- 20 releases, from 0.9.0 to 1.4.0.
 
 </td>
 <td width="50%" valign="top">
@@ -93,7 +92,7 @@ questions, and get a complete system that you can keep current without flashing 
 - Netinstall ISO and guided installer that select drivers from the detected hardware.
 - Standard, tiling or no-desktop profiles on Hyprland; `demiarch update` keeps the system
   current.
-- 19 releases, from v0.1.0 to v0.1.18, plus the installer ISO. Shell, licensed 0BSD.
+- Includes the installer ISO. Shell, licensed 0BSD.
 
 </td>
 </tr>
@@ -101,8 +100,13 @@ questions, and get a complete system that you can keep current without flashing 
 
 ### Software
 
-When the software I want doesn't exist, I create it myself. My software is built in Godot 4 with
-GDScript and is in development.
+When the software I want doesn't exist, I create it myself.
+
+- [demiArch][demiarch]: my own Arch-based Linux distro, a semi-declarative setup built to feel
+  like Nix without leaving Arch.
+- [Arcessa Launcher][arcessa]: my own Android launcher, built around search, with everything
+  under your thumb.
+- **More software**: additional software is in development.
 
 <p align="center">
   <picture>
@@ -115,8 +119,8 @@ GDScript and is in development.
 
 ### Arcessa Launcher
 
-- **Code layout.** Shared launcher code lives in `app/src/main`: 55 Kotlin files in `data/`
-  (apps, search, history, contacts, settings) and 42 in `ui/` (Compose screens).
+- **Code layout.** Shared launcher code lives in `app/src/main`: Kotlin in `data/`
+  (apps, search, history, contacts, settings) and Compose screens in `ui/`.
 - **Distribution flavors.** One `distribution` flavor dimension builds four variants:
   - `github`: includes an update check that reads this repository's latest release.
   - `play` and `fdroid`: no update code.
