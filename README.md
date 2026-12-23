@@ -20,7 +20,13 @@ Everything below is software I wanted and couldn't find, built my way.
   <a href="https://godotengine.org/"><img src="https://skillicons.dev/icons?i=godot" alt="Godot"></a>&nbsp;
   <a href="https://www.lua.org/"><img src="https://skillicons.dev/icons?i=lua" alt="Lua"></a>&nbsp;
   <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://skillicons.dev/icons?i=js" alt="JavaScript"></a>&nbsp;
-  <a href="https://github.com/features/actions"><img src="https://skillicons.dev/icons?i=githubactions" alt="GitHub Actions"></a>
+  <a href="https://github.com/features/actions"><img src="https://skillicons.dev/icons?i=githubactions" alt="GitHub Actions"></a>&nbsp;
+  <a href="https://hypr.land/"><img src="https://cdn.simpleicons.org/hyprland" alt="Hyprland" width="48" height="48"></a>&nbsp;
+  <a href="https://developer.android.com/compose"><img src="https://cdn.simpleicons.org/jetpackcompose" alt="Jetpack Compose" width="48" height="48"></a>&nbsp;
+  <a href="https://gradle.org/"><img src="https://skillicons.dev/icons?i=gradle" alt="Gradle"></a>&nbsp;
+  <a href="https://github.com/Limine-Bootloader/Limine"><img src="https://github.com/Limine-Bootloader/Limine/raw/trunk/logo.png" alt="Limine" height="48"></a>&nbsp;
+  <a href="https://zmk.dev/"><img src="https://zmk.dev/img/zmk_logo.svg" alt="ZMK" width="48" height="48"></a>&nbsp;
+  <a href="https://www.python.org/"><img src="https://skillicons.dev/icons?i=python" alt="Python"></a>
 </p>
 
 <p align="center">
@@ -176,7 +182,7 @@ When the software I want doesn't exist, I create it myself.
 
 ## Tech stack
 
-**Languages:** Kotlin, Shell, GDScript, Lua, JavaScript
+**Languages:** Kotlin, Shell, GDScript, Lua, JavaScript, Python
 **Platforms and tools:** Android, Jetpack Compose, Gradle, Godot 4, Arch Linux, Hyprland,
 btrfs, Limine, matugen, ZMK, GitHub Actions
 **Licenses:** Arcessa Launcher is GPL-3.0. demiArch is 0BSD.
