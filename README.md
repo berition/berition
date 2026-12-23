@@ -12,24 +12,6 @@
 Everything below is software I wanted and couldn't find, built my way.
 
 <p align="center">
-  <a href="https://kotlinlang.org/"><img src="https://skillicons.dev/icons?i=kotlin" alt="Kotlin"></a>&nbsp;
-  <a href="https://developer.android.com/studio"><img src="https://skillicons.dev/icons?i=androidstudio" alt="Android Studio"></a>&nbsp;
-  <a href="https://www.gnu.org/software/bash/"><img src="https://skillicons.dev/icons?i=bash" alt="Bash"></a>&nbsp;
-  <a href="https://archlinux.org/"><img src="https://skillicons.dev/icons?i=arch" alt="Arch Linux"></a>&nbsp;
-  <a href="https://www.kernel.org/"><img src="https://skillicons.dev/icons?i=linux" alt="Linux"></a>&nbsp;
-  <a href="https://godotengine.org/"><img src="https://skillicons.dev/icons?i=godot" alt="Godot"></a>&nbsp;
-  <a href="https://www.lua.org/"><img src="https://skillicons.dev/icons?i=lua" alt="Lua"></a>&nbsp;
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://skillicons.dev/icons?i=js" alt="JavaScript"></a>&nbsp;
-  <a href="https://github.com/features/actions"><img src="https://skillicons.dev/icons?i=githubactions" alt="GitHub Actions"></a>&nbsp;
-  <a href="https://hypr.land/"><img src="https://cdn.simpleicons.org/hyprland" alt="Hyprland" width="48" height="48"></a>&nbsp;
-  <a href="https://developer.android.com/compose"><img src="https://cdn.simpleicons.org/jetpackcompose" alt="Jetpack Compose" width="48" height="48"></a>&nbsp;
-  <a href="https://gradle.org/"><img src="https://skillicons.dev/icons?i=gradle" alt="Gradle"></a>&nbsp;
-  <a href="https://github.com/Limine-Bootloader/Limine"><img src="https://github.com/Limine-Bootloader/Limine/raw/trunk/logo.png" alt="Limine" height="48"></a>&nbsp;
-  <a href="https://zmk.dev/"><img src="https://zmk.dev/img/zmk_logo.svg" alt="ZMK" width="48" height="48"></a>&nbsp;
-  <a href="https://www.python.org/"><img src="https://skillicons.dev/icons?i=python" alt="Python"></a>
-</p>
-
-<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="divider-dark.svg">
     <img src="divider-light.svg" alt="" width="100%">
@@ -186,6 +168,24 @@ When the software I want doesn't exist, I create it myself.
 **Platforms and tools:** Android, Jetpack Compose, Gradle, Godot 4, Arch Linux, Hyprland,
 btrfs, Limine, matugen, ZMK, GitHub Actions
 **Licenses:** Arcessa Launcher is GPL-3.0. demiArch is 0BSD.
+
+<p align="center">
+  <a href="https://kotlinlang.org/"><img src="https://skillicons.dev/icons?i=kotlin" alt="Kotlin"></a>&nbsp;
+  <a href="https://developer.android.com/studio"><img src="https://skillicons.dev/icons?i=androidstudio" alt="Android Studio"></a>&nbsp;
+  <a href="https://www.gnu.org/software/bash/"><img src="https://skillicons.dev/icons?i=bash" alt="Bash"></a>&nbsp;
+  <a href="https://archlinux.org/"><img src="https://skillicons.dev/icons?i=arch" alt="Arch Linux"></a>&nbsp;
+  <a href="https://www.kernel.org/"><img src="https://skillicons.dev/icons?i=linux" alt="Linux"></a>&nbsp;
+  <a href="https://godotengine.org/"><img src="https://skillicons.dev/icons?i=godot" alt="Godot"></a>&nbsp;
+  <a href="https://www.lua.org/"><img src="https://skillicons.dev/icons?i=lua" alt="Lua"></a>&nbsp;
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://skillicons.dev/icons?i=js" alt="JavaScript"></a>&nbsp;
+  <a href="https://github.com/features/actions"><img src="https://skillicons.dev/icons?i=githubactions" alt="GitHub Actions"></a>&nbsp;
+  <a href="https://hypr.land/"><img src="https://cdn.simpleicons.org/hyprland" alt="Hyprland" width="48" height="48"></a>&nbsp;
+  <a href="https://developer.android.com/compose"><img src="https://cdn.simpleicons.org/jetpackcompose" alt="Jetpack Compose" width="48" height="48"></a>&nbsp;
+  <a href="https://gradle.org/"><img src="https://skillicons.dev/icons?i=gradle" alt="Gradle"></a>&nbsp;
+  <a href="https://github.com/Limine-Bootloader/Limine"><img src="https://github.com/Limine-Bootloader/Limine/raw/trunk/logo.png" alt="Limine" height="48"></a>&nbsp;
+  <a href="https://zmk.dev/"><img src="https://zmk.dev/img/zmk_logo.svg" alt="ZMK" width="48" height="48"></a>&nbsp;
+  <a href="https://www.python.org/"><img src="https://skillicons.dev/icons?i=python" alt="Python"></a>
+</p>
 
 <p align="center">
   <picture>
