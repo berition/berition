@@ -106,6 +106,8 @@ When the software I want doesn't exist, I create it myself.
   like Nix without leaving Arch.
 - [Arcessa Launcher][arcessa]: my own Android launcher, built around search, with everything
   under your thumb.
+- [Steam Launch Commander][steam-launch-commander]: a standalone Steam launch wrapper, CLI, optional
+  settings panel, and unlisted Millennium plugin for managing per-game launch environments on Linux.
 - **More software**: additional software is in development.
 
 <p align="center">
@@ -185,6 +187,7 @@ Questions, feedback or collaboration: open an issue on the relevant repository, 
 
 [arcessa]: https://github.com/berition/arcessa-launcher
 [demiarch]: https://github.com/berition/demiArch
+[steam-launch-commander]: https://github.com/berition/steam-launch-commander
 
 [arcessa-releases]: https://github.com/berition/arcessa-launcher/releases/latest
 [arcessa-license]: https://github.com/berition/arcessa-launcher/blob/main/LICENSE
