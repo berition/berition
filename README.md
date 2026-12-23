@@ -170,19 +170,22 @@ btrfs, Limine, matugen, ZMK, GitHub Actions
 **Licenses:** Arcessa Launcher is GPL-3.0. demiArch is 0BSD.
 
 <p align="center">
-  <a href="https://kotlinlang.org/"><img src="https://kotlinlang.org/images/favicon/favicon.svg" alt="Kotlin" width="48" height="48"></a>&nbsp;
-  <a href="https://developer.android.com/studio"><img src="https://developer.android.com/static/studio/images/android-studio-stable.svg" alt="Android Studio" width="48" height="48"></a>&nbsp;
-  <a href="https://archlinux.org/"><img src="https://archlinux.org/static/archlinux_common_style/apple-touch-icon-144x144.png" alt="Arch Linux" width="48" height="48"></a>&nbsp;
-  <a href="https://www.kernel.org/"><img src="https://www.kernel.org/theme/images/logos/favicon.png" alt="Linux" width="48" height="48"></a>&nbsp;
-  <a href="https://godotengine.org/"><img src="https://godotengine.org/assets/press/icon_color.svg" alt="Godot" width="48" height="48"></a>&nbsp;
-  <a href="https://www.lua.org/"><img src="https://www.lua.org/images/luaa.gif" alt="Lua" width="48" height="48"></a>&nbsp;
-  <a href="https://hypr.land/"><img src="https://raw.githubusercontent.com/hyprwm/hyprland-wiki/main/static/favicon.svg" alt="Hyprland" width="48" height="48"></a>&nbsp;
-  <a href="https://developer.android.com/compose"><img src="https://raw.githubusercontent.com/JetBrains/compose-multiplatform/master/artwork/compose-logo.svg" alt="Jetpack Compose" width="48" height="48"></a>&nbsp;
-  <a href="https://gradle.org/"><img src="https://gradle.org/assets/icon/apple-touch-icon.png" alt="Gradle" width="48" height="48"></a>&nbsp;
-  <a href="https://github.com/Limine-Bootloader/Limine"><img src="https://github.com/Limine-Bootloader/Limine/raw/trunk/logo.png" alt="Limine" width="48" height="48"></a>&nbsp;
-  <a href="https://zmk.dev/"><img src="https://zmk.dev/img/favicon.ico" alt="ZMK" width="48" height="48"></a>&nbsp;
-  <a href="https://www.python.org/"><img src="https://s3.dualstack.us-east-2.amazonaws.com/pythondotorg-assets/media/files/python-logo-only.svg" alt="Python" height="48"></a>
+  <a href="https://kotlinlang.org/"><picture><source media="(prefers-color-scheme: dark)" srcset="tech-stack/kotlin-dark.svg"><img src="tech-stack/kotlin-light.svg" alt="Kotlin" width="48" height="48"></picture></a>
+  <a href="https://developer.android.com/studio"><img src="tech-stack/android-studio-light.svg" alt="Android Studio" width="48" height="48"></a>
+  <a href="https://www.gnu.org/software/bash/"><picture><source media="(prefers-color-scheme: dark)" srcset="tech-stack/bash-dark.svg"><img src="tech-stack/bash-light.svg" alt="Bash" width="48" height="48"></picture></a>
+  <a href="https://archlinux.org/"><picture><source media="(prefers-color-scheme: dark)" srcset="tech-stack/arch-linux-dark.svg"><img src="tech-stack/arch-linux-light.svg" alt="Arch Linux" width="48" height="48"></picture></a>
+  <a href="https://www.kernel.org/"><img src="tech-stack/linux-light.svg" alt="Linux" width="48" height="48"></a>
+  <a href="https://godotengine.org/"><picture><source media="(prefers-color-scheme: dark)" srcset="tech-stack/godot-dark.svg"><img src="tech-stack/godot-light.svg" alt="Godot" width="48" height="48"></picture></a>
+  <a href="https://www.lua.org/"><img src="tech-stack/lua-light.svg" alt="Lua" width="48" height="48"></a>
+  <a href="https://developer.mozilla.org/docs/Web/JavaScript"><img src="tech-stack/javascript-light.svg" alt="JavaScript" width="48" height="48"></a>
+  <a href="https://github.com/features/actions"><picture><source media="(prefers-color-scheme: dark)" srcset="tech-stack/github-actions-dark.svg"><img src="tech-stack/github-actions-light.svg" alt="GitHub Actions" width="48" height="48"></picture></a>
+  <a href="https://hypr.land/"><img src="tech-stack/hyprland-light.svg" alt="Hyprland" width="48" height="48"></a>
+  <a href="https://developer.android.com/compose"><picture><source media="(prefers-color-scheme: dark)" srcset="tech-stack/jetpack-compose-dark.svg"><img src="tech-stack/jetpack-compose-light.svg" alt="Jetpack Compose" width="48" height="48"></picture></a>
+  <a href="https://gradle.org/"><img src="tech-stack/gradle-light.svg" alt="Gradle" width="48" height="48"></a>
+  <a href="https://www.python.org/"><picture><source media="(prefers-color-scheme: dark)" srcset="tech-stack/python-dark.svg"><img src="tech-stack/python-light.svg" alt="Python" width="48" height="48"></picture></a>
 </p>
+
+<p align="center"><sub>Limine, ZMK, btrfs, matugen</sub></p>
 
 <p align="center">
   <picture>
