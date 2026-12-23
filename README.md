@@ -170,21 +170,18 @@ btrfs, Limine, matugen, ZMK, GitHub Actions
 **Licenses:** Arcessa Launcher is GPL-3.0. demiArch is 0BSD.
 
 <p align="center">
-  <a href="https://kotlinlang.org/"><img src="https://skillicons.dev/icons?i=kotlin" alt="Kotlin"></a>&nbsp;
-  <a href="https://developer.android.com/studio"><img src="https://skillicons.dev/icons?i=androidstudio" alt="Android Studio"></a>&nbsp;
-  <a href="https://www.gnu.org/software/bash/"><img src="https://skillicons.dev/icons?i=bash" alt="Bash"></a>&nbsp;
-  <a href="https://archlinux.org/"><img src="https://skillicons.dev/icons?i=arch" alt="Arch Linux"></a>&nbsp;
-  <a href="https://www.kernel.org/"><img src="https://skillicons.dev/icons?i=linux" alt="Linux"></a>&nbsp;
-  <a href="https://godotengine.org/"><img src="https://skillicons.dev/icons?i=godot" alt="Godot"></a>&nbsp;
-  <a href="https://www.lua.org/"><img src="https://skillicons.dev/icons?i=lua" alt="Lua"></a>&nbsp;
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://skillicons.dev/icons?i=js" alt="JavaScript"></a>&nbsp;
-  <a href="https://github.com/features/actions"><img src="https://skillicons.dev/icons?i=githubactions" alt="GitHub Actions"></a>&nbsp;
-  <a href="https://hypr.land/"><img src="https://cdn.simpleicons.org/hyprland" alt="Hyprland" width="48" height="48"></a>&nbsp;
-  <a href="https://developer.android.com/compose"><img src="https://cdn.simpleicons.org/jetpackcompose" alt="Jetpack Compose" width="48" height="48"></a>&nbsp;
-  <a href="https://gradle.org/"><img src="https://skillicons.dev/icons?i=gradle" alt="Gradle"></a>&nbsp;
-  <a href="https://github.com/Limine-Bootloader/Limine"><img src="https://github.com/Limine-Bootloader/Limine/raw/trunk/logo.png" alt="Limine" height="48"></a>&nbsp;
-  <a href="https://zmk.dev/"><img src="https://zmk.dev/img/zmk_logo.svg" alt="ZMK" width="48" height="48"></a>&nbsp;
-  <a href="https://www.python.org/"><img src="https://skillicons.dev/icons?i=python" alt="Python"></a>
+  <a href="https://kotlinlang.org/"><img src="https://kotlinlang.org/images/favicon/favicon.svg" alt="Kotlin" width="48" height="48"></a>&nbsp;
+  <a href="https://developer.android.com/studio"><img src="https://developer.android.com/static/studio/images/android-studio-stable.svg" alt="Android Studio" width="48" height="48"></a>&nbsp;
+  <a href="https://archlinux.org/"><img src="https://archlinux.org/static/archlinux_common_style/apple-touch-icon-144x144.png" alt="Arch Linux" width="48" height="48"></a>&nbsp;
+  <a href="https://www.kernel.org/"><img src="https://www.kernel.org/theme/images/logos/favicon.png" alt="Linux" width="48" height="48"></a>&nbsp;
+  <a href="https://godotengine.org/"><img src="https://godotengine.org/assets/press/icon_color.svg" alt="Godot" width="48" height="48"></a>&nbsp;
+  <a href="https://www.lua.org/"><img src="https://www.lua.org/images/luaa.gif" alt="Lua" width="48" height="48"></a>&nbsp;
+  <a href="https://hypr.land/"><img src="https://raw.githubusercontent.com/hyprwm/hyprland-wiki/main/static/favicon.svg" alt="Hyprland" width="48" height="48"></a>&nbsp;
+  <a href="https://developer.android.com/compose"><img src="https://raw.githubusercontent.com/JetBrains/compose-multiplatform/master/artwork/compose-logo.svg" alt="Jetpack Compose" width="48" height="48"></a>&nbsp;
+  <a href="https://gradle.org/"><img src="https://gradle.org/assets/icon/apple-touch-icon.png" alt="Gradle" width="48" height="48"></a>&nbsp;
+  <a href="https://github.com/Limine-Bootloader/Limine"><img src="https://github.com/Limine-Bootloader/Limine/raw/trunk/logo.png" alt="Limine" width="48" height="48"></a>&nbsp;
+  <a href="https://zmk.dev/"><img src="https://zmk.dev/img/favicon.ico" alt="ZMK" width="48" height="48"></a>&nbsp;
+  <a href="https://www.python.org/"><img src="https://s3.dualstack.us-east-2.amazonaws.com/pythondotorg-assets/media/files/python-logo-only.svg" alt="Python" height="48"></a>
 </p>
 
 <p align="center">
