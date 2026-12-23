@@ -12,18 +12,6 @@
 Everything below is software I wanted and couldn't find, built my way.
 
 <p align="center">
-  <a href="https://kotlinlang.org/"><img src="https://skillicons.dev/icons?i=kotlin" alt="Kotlin"></a>&nbsp;
-  <a href="https://developer.android.com/studio"><img src="https://skillicons.dev/icons?i=androidstudio" alt="Android Studio"></a>&nbsp;
-  <a href="https://www.gnu.org/software/bash/"><img src="https://skillicons.dev/icons?i=bash" alt="Bash"></a>&nbsp;
-  <a href="https://archlinux.org/"><img src="https://skillicons.dev/icons?i=arch" alt="Arch Linux"></a>&nbsp;
-  <a href="https://www.kernel.org/"><img src="https://skillicons.dev/icons?i=linux" alt="Linux"></a>&nbsp;
-  <a href="https://godotengine.org/"><img src="https://skillicons.dev/icons?i=godot" alt="Godot"></a>&nbsp;
-  <a href="https://www.lua.org/"><img src="https://skillicons.dev/icons?i=lua" alt="Lua"></a>&nbsp;
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://skillicons.dev/icons?i=js" alt="JavaScript"></a>&nbsp;
-  <a href="https://github.com/features/actions"><img src="https://skillicons.dev/icons?i=githubactions" alt="GitHub Actions"></a>
-</p>
-
-<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="divider-dark.svg">
     <img src="divider-light.svg" alt="" width="100%">
@@ -176,10 +164,28 @@ When the software I want doesn't exist, I create it myself.
 
 ## Tech stack
 
-**Languages:** Kotlin, Shell, GDScript, Lua, JavaScript
+**Languages:** Kotlin, Shell, GDScript, Lua, JavaScript, Python
 **Platforms and tools:** Android, Jetpack Compose, Gradle, Godot 4, Arch Linux, Hyprland,
 btrfs, Limine, matugen, ZMK, GitHub Actions
 **Licenses:** Arcessa Launcher is GPL-3.0. demiArch is 0BSD.
+
+<p align="center">
+  <a href="https://kotlinlang.org/"><picture><source media="(prefers-color-scheme: dark)" srcset="tech-stack/kotlin-dark.svg"><img src="tech-stack/kotlin-light.svg" alt="Kotlin" width="48" height="48"></picture></a>
+  <a href="https://developer.android.com/studio"><img src="tech-stack/android-studio-light.svg" alt="Android Studio" width="48" height="48"></a>
+  <a href="https://www.gnu.org/software/bash/"><picture><source media="(prefers-color-scheme: dark)" srcset="tech-stack/bash-dark.svg"><img src="tech-stack/bash-light.svg" alt="Bash" width="48" height="48"></picture></a>
+  <a href="https://archlinux.org/"><picture><source media="(prefers-color-scheme: dark)" srcset="tech-stack/arch-linux-dark.svg"><img src="tech-stack/arch-linux-light.svg" alt="Arch Linux" width="48" height="48"></picture></a>
+  <a href="https://www.kernel.org/"><img src="tech-stack/linux-light.svg" alt="Linux" width="48" height="48"></a>
+  <a href="https://godotengine.org/"><picture><source media="(prefers-color-scheme: dark)" srcset="tech-stack/godot-dark.svg"><img src="tech-stack/godot-light.svg" alt="Godot" width="48" height="48"></picture></a>
+  <a href="https://www.lua.org/"><img src="tech-stack/lua-light.svg" alt="Lua" width="48" height="48"></a>
+  <a href="https://developer.mozilla.org/docs/Web/JavaScript"><img src="tech-stack/javascript-light.svg" alt="JavaScript" width="48" height="48"></a>
+  <a href="https://github.com/features/actions"><picture><source media="(prefers-color-scheme: dark)" srcset="tech-stack/github-actions-dark.svg"><img src="tech-stack/github-actions-light.svg" alt="GitHub Actions" width="48" height="48"></picture></a>
+  <a href="https://hypr.land/"><img src="tech-stack/hyprland-light.svg" alt="Hyprland" width="48" height="48"></a>
+  <a href="https://developer.android.com/compose"><picture><source media="(prefers-color-scheme: dark)" srcset="tech-stack/jetpack-compose-dark.svg"><img src="tech-stack/jetpack-compose-light.svg" alt="Jetpack Compose" width="48" height="48"></picture></a>
+  <a href="https://gradle.org/"><img src="tech-stack/gradle-light.svg" alt="Gradle" width="48" height="48"></a>
+  <a href="https://www.python.org/"><picture><source media="(prefers-color-scheme: dark)" srcset="tech-stack/python-dark.svg"><img src="tech-stack/python-light.svg" alt="Python" width="48" height="48"></picture></a>
+</p>
+
+<p align="center"><sub>Limine, ZMK, btrfs, matugen</sub></p>
 
 <p align="center">
   <picture>
