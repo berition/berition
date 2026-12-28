@@ -1,194 +1,123 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="828" viewBox="0 0 1200 828" role="img" aria-labelledby="banner-title">
-  <title id="banner-title">PSYberition: build --dont-settle</title>
+  <title id="banner-title">Neovim editing profile.lua, a Lua golf snippet that decodes to PSYberition: developer of Linux systems, Android apps, and custom tools</title>
   <defs>
     <linearGradient id="border" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#3fb950"/>
       <stop offset="1" stop-color="#4493f8"/>
     </linearGradient>
-    <clipPath id="reveal-name"><rect class="reveal reveal-name" x="131.97" y="546" width="351.2" height="66"/></clipPath>
-    <clipPath id="reveal-role"><rect class="reveal reveal-role" x="131.97" y="646" width="896.1" height="44"/></clipPath>
-    <clipPath id="reveal-motto"><rect class="reveal reveal-motto" x="131.97" y="692" width="320.4" height="44"/></clipPath>
+    <clipPath id="win"><rect x="8" y="8" width="1184" height="812" rx="15"/></clipPath>
   </defs>
   <style>
     .mono { font-family: "Cartograph CF", ui-monospace, "SFMono-Regular", "DejaVu Sans Mono", Menlo, Consolas, monospace; }
-    .reveal { animation-timing-function: steps(1, end); animation-fill-mode: both; }
-    .reveal-name { animation: type-name 9s steps(1, end) infinite; }
-    @keyframes type-name { 0%, 2% { width: 0; } 4% { width: 29.3px; } 6% { width: 57.6px; } 8% { width: 85.9px; } 10% { width: 114.2px; } 12% { width: 142.4px; } 14% { width: 170.7px; } 16% { width: 199.0px; } 18% { width: 227.3px; } 20% { width: 255.6px; } 22% { width: 283.9px; } 24%, 96% { width: 351.2px; } 96.01%, 100% { width: 0; } }
-
-    .reveal-role { animation: type-role 9s steps(1, end) infinite; }
-    @keyframes type-role { 0%, 27% { width: 0; } 27.655% { width: 15.8px; } 28.31% { width: 30.5px; } 28.966% { width: 45.3px; } 29.621% { width: 60.0px; } 30.276% { width: 74.8px; } 30.931% { width: 89.6px; } 31.586% { width: 104.3px; } 32.241% { width: 119.1px; } 32.897% { width: 133.8px; } 33.552% { width: 148.6px; } 34.207% { width: 163.4px; } 34.862% { width: 178.1px; } 35.517% { width: 192.9px; } 36.172% { width: 207.7px; } 36.828% { width: 222.4px; } 37.483% { width: 237.2px; } 38.138% { width: 251.9px; } 38.793% { width: 266.7px; } 39.448% { width: 281.5px; } 40.103% { width: 296.2px; } 40.759% { width: 311.0px; } 41.414% { width: 325.7px; } 42.069% { width: 340.5px; } 42.724% { width: 355.3px; } 43.379% { width: 370.0px; } 44.034% { width: 384.8px; } 44.69% { width: 399.6px; } 45.345% { width: 414.3px; } 46% { width: 429.1px; } 46.655% { width: 443.8px; } 47.31% { width: 458.6px; } 47.966% { width: 473.4px; } 48.621% { width: 488.1px; } 49.276% { width: 502.9px; } 49.931% { width: 517.6px; } 50.586% { width: 532.4px; } 51.241% { width: 547.2px; } 51.897% { width: 561.9px; } 52.552% { width: 576.7px; } 53.207% { width: 591.4px; } 53.862% { width: 606.2px; } 54.517% { width: 621.0px; } 55.172% { width: 635.7px; } 55.828% { width: 650.5px; } 56.483% { width: 665.2px; } 57.138% { width: 680.0px; } 57.793% { width: 694.8px; } 58.448% { width: 709.5px; } 59.103% { width: 724.3px; } 59.759% { width: 739.1px; } 60.414% { width: 753.8px; } 61.069% { width: 768.6px; } 61.724% { width: 783.3px; } 62.379% { width: 798.1px; } 63.034% { width: 812.9px; } 63.69% { width: 827.6px; } 64.345% { width: 842.4px; } 65%, 96% { width: 896.1px; } 96.01%, 100% { width: 0; } }
-
-    .reveal-motto { animation: type-motto 9s steps(1, end) infinite; }
-    @keyframes type-motto { 0%, 68% { width: 0; } 68.842% { width: 15.8px; } 69.684% { width: 30.5px; } 70.526% { width: 45.3px; } 71.368% { width: 60.0px; } 72.211% { width: 74.8px; } 73.053% { width: 89.6px; } 73.895% { width: 104.3px; } 74.737% { width: 119.1px; } 75.579% { width: 133.8px; } 76.421% { width: 148.6px; } 77.263% { width: 163.4px; } 78.105% { width: 178.1px; } 78.947% { width: 192.9px; } 79.789% { width: 207.6px; } 80.632% { width: 222.4px; } 81.474% { width: 237.2px; } 82.316% { width: 251.9px; } 83.158% { width: 266.7px; } 84%, 96% { width: 320.4px; } 96.01%, 100% { width: 0; } }
-    .cursor { animation: blink 1.06s steps(1, end) infinite, cursor-move 9s steps(1, end) infinite; }
-    @keyframes cursor-move {
-      0% { transform: translate(132.0px, 586px); }
-      2% { transform: translate(132.0px, 604px); }
-      4% { transform: translate(164.3px, 604px); }
-      6% { transform: translate(192.6px, 604px); }
-      8% { transform: translate(220.8px, 604px); }
-      10% { transform: translate(249.1px, 604px); }
-      12% { transform: translate(277.4px, 604px); }
-      14% { transform: translate(305.7px, 604px); }
-      16% { transform: translate(334.0px, 604px); }
-      18% { transform: translate(362.3px, 604px); }
-      20% { transform: translate(390.6px, 604px); }
-      22% { transform: translate(418.9px, 604px); }
-      24% { transform: translate(447.2px, 604px); }
-      27% { transform: translate(132.0px, 686px); }
-      27.655% { transform: translate(150.7px, 686px); }
-      28.31% { transform: translate(165.4px, 686px); }
-      28.966% { transform: translate(180.2px, 686px); }
-      29.621% { transform: translate(194.9px, 686px); }
-      30.276% { transform: translate(209.7px, 686px); }
-      30.931% { transform: translate(224.5px, 686px); }
-      31.586% { transform: translate(239.2px, 686px); }
-      32.241% { transform: translate(254.0px, 686px); }
-      32.897% { transform: translate(268.8px, 686px); }
-      33.552% { transform: translate(283.5px, 686px); }
-      34.207% { transform: translate(298.3px, 686px); }
-      34.862% { transform: translate(313.0px, 686px); }
-      35.517% { transform: translate(327.8px, 686px); }
-      36.172% { transform: translate(342.6px, 686px); }
-      36.828% { transform: translate(357.3px, 686px); }
-      37.483% { transform: translate(372.1px, 686px); }
-      38.138% { transform: translate(386.8px, 686px); }
-      38.793% { transform: translate(401.6px, 686px); }
-      39.448% { transform: translate(416.4px, 686px); }
-      40.103% { transform: translate(431.1px, 686px); }
-      40.759% { transform: translate(445.9px, 686px); }
-      41.414% { transform: translate(460.6px, 686px); }
-      42.069% { transform: translate(475.4px, 686px); }
-      42.724% { transform: translate(490.2px, 686px); }
-      43.379% { transform: translate(504.9px, 686px); }
-      44.034% { transform: translate(519.7px, 686px); }
-      44.69% { transform: translate(534.4px, 686px); }
-      45.345% { transform: translate(549.2px, 686px); }
-      46% { transform: translate(564.0px, 686px); }
-      46.655% { transform: translate(578.7px, 686px); }
-      47.31% { transform: translate(593.5px, 686px); }
-      47.966% { transform: translate(608.3px, 686px); }
-      48.621% { transform: translate(623.0px, 686px); }
-      49.276% { transform: translate(637.8px, 686px); }
-      49.931% { transform: translate(652.5px, 686px); }
-      50.586% { transform: translate(667.3px, 686px); }
-      51.241% { transform: translate(682.1px, 686px); }
-      51.897% { transform: translate(696.8px, 686px); }
-      52.552% { transform: translate(711.6px, 686px); }
-      53.207% { transform: translate(726.3px, 686px); }
-      53.862% { transform: translate(741.1px, 686px); }
-      54.517% { transform: translate(755.9px, 686px); }
-      55.172% { transform: translate(770.6px, 686px); }
-      55.828% { transform: translate(785.4px, 686px); }
-      56.483% { transform: translate(800.1px, 686px); }
-      57.138% { transform: translate(814.9px, 686px); }
-      57.793% { transform: translate(829.7px, 686px); }
-      58.448% { transform: translate(844.4px, 686px); }
-      59.103% { transform: translate(859.2px, 686px); }
-      59.759% { transform: translate(874.0px, 686px); }
-      60.414% { transform: translate(888.7px, 686px); }
-      61.069% { transform: translate(903.5px, 686px); }
-      61.724% { transform: translate(918.2px, 686px); }
-      62.379% { transform: translate(933.0px, 686px); }
-      63.034% { transform: translate(947.8px, 686px); }
-      63.69% { transform: translate(962.5px, 686px); }
-      64.345% { transform: translate(977.3px, 686px); }
-      65% { transform: translate(992.0px, 686px); }
-      68% { transform: translate(132.0px, 732px); }
-      68.842% { transform: translate(150.7px, 732px); }
-      69.684% { transform: translate(165.5px, 732px); }
-      70.526% { transform: translate(180.2px, 732px); }
-      71.368% { transform: translate(195.0px, 732px); }
-      72.211% { transform: translate(209.8px, 732px); }
-      73.053% { transform: translate(224.5px, 732px); }
-      73.895% { transform: translate(239.3px, 732px); }
-      74.737% { transform: translate(254.1px, 732px); }
-      75.579% { transform: translate(268.8px, 732px); }
-      76.421% { transform: translate(283.6px, 732px); }
-      77.263% { transform: translate(298.3px, 732px); }
-      78.105% { transform: translate(313.1px, 732px); }
-      78.947% { transform: translate(327.9px, 732px); }
-      79.789% { transform: translate(342.6px, 732px); }
-      80.632% { transform: translate(357.4px, 732px); }
-      81.474% { transform: translate(372.1px, 732px); }
-      82.316% { transform: translate(386.9px, 732px); }
-      83.158% { transform: translate(401.6px, 732px); }
-      84% { transform: translate(416.4px, 732px); }
-      96.01% { transform: translate(132.0px, 586px); }
-      100% { transform: translate(132.0px, 586px); }
-    }
-    @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
-    @media (prefers-reduced-motion: reduce) {
-      .reveal { animation: none; }
-      .cursor { animation: none; opacity: 1; transform: translate(416.4px, 732px); }
-    }
   </style>
 
   <rect width="1200" height="828" rx="22" fill="#151b23"/>
+  <g clip-path="url(#win)">
+    <rect x="8" y="8" width="1184" height="60" fill="#212830"/>
+    <rect x="28" y="18" width="191.88" height="40" rx="8" fill="#151b23"/>
+  </g>
+  <text class="mono" x="42.76" y="47.00" font-size="22" font-weight="700" fill="#f0f6fc">profile.lua</text>
+  <text class="mono" x="1168.00" y="47.00" font-size="22" text-anchor="end" fill="#9198a1">nvim</text>
+  <text class="mono" x="92.00" y="124.00" font-size="24" font-weight="700" text-anchor="end" fill="#f0f6fc">1</text>
+  <text class="mono" x="118.00" y="124.00" font-size="24" fill="#f0f6fc">B</text>
+  <text class="mono" x="132.76" y="124.00" font-size="24" fill="#f0f6fc">=</text>
+  <text class="mono" x="147.52" y="124.00" font-size="24" fill="#a5d6ff">'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/'</text>
+  <rect x="118.00" y="100.00" width="14.76" height="32" fill="#f0f6fc" fill-opacity="0.85"/>
+  <text class="mono" x="118.00" y="124.00" font-size="24" fill="#151b23">B</text>
+  <text class="mono" x="92.00" y="182.00" font-size="24" text-anchor="end" fill="#6e7681">1</text>
+  <text class="mono" x="118.00" y="182.00" font-size="24" fill="#f0f6fc">o</text>
+  <text class="mono" x="132.76" y="182.00" font-size="24" fill="#f0f6fc">=</text>
+  <text class="mono" x="147.52" y="182.00" font-size="24" fill="#a5d6ff">''</text>
+  <text class="mono" x="177.04" y="182.00" font-size="24" fill="#f0f6fc">n</text>
+  <text class="mono" x="191.80" y="182.00" font-size="24" fill="#f0f6fc">=</text>
+  <text class="mono" x="206.56" y="182.00" font-size="24" fill="#79c0ff">0</text>
+  <text class="mono" x="236.08" y="182.00" font-size="24" fill="#f0f6fc">k</text>
+  <text class="mono" x="250.84" y="182.00" font-size="24" fill="#f0f6fc">=</text>
+  <text class="mono" x="265.60" y="182.00" font-size="24" fill="#79c0ff">0</text>
+  <text class="mono" x="295.12" y="182.00" font-size="24" fill="#ff7b72">for</text>
+  <text class="mono" x="354.16" y="182.00" font-size="24" fill="#f0f6fc">c</text>
+  <text class="mono" x="383.68" y="182.00" font-size="24" fill="#ff7b72">in</text>
+  <text class="mono" x="413.20" y="182.00" font-size="24" fill="#f0f6fc">(</text>
+  <text class="mono" x="427.96" y="182.00" font-size="24" fill="#a5d6ff">'UFNZYmVyaXRpb246IGRldmVsb3BlciBvZiBMaW51eCBz'</text>
+  <text class="mono" x="92.00" y="240.00" font-size="24" text-anchor="end" fill="#6e7681">2</text>
+  <text class="mono" x="118.00" y="240.00" font-size="24" fill="#f0f6fc">..</text>
+  <text class="mono" x="147.52" y="240.00" font-size="24" fill="#a5d6ff">'eXN0ZW1zLCBBbmRyb2lkIGFwcHMsIGFuZCBjdXN0b20gdG9vbHM='</text>
+  <text class="mono" x="944.56" y="240.00" font-size="24" fill="#f0f6fc">):</text>
+  <text class="mono" x="974.08" y="240.00" font-size="24" fill="#d2a8ff">gmatch</text>
+  <text class="mono" x="1062.64" y="240.00" font-size="24" fill="#a5d6ff">'.'</text>
+  <text class="mono" x="1106.92" y="240.00" font-size="24" fill="#ff7b72">do</text>
+  <text class="mono" x="92.00" y="298.00" font-size="24" text-anchor="end" fill="#6e7681">3</text>
+  <text class="mono" x="118.00" y="298.00" font-size="24" fill="#ff7b72">if</text>
+  <text class="mono" x="162.28" y="298.00" font-size="24" fill="#f0f6fc">c</text>
+  <text class="mono" x="177.04" y="298.00" font-size="24" fill="#f0f6fc">~=</text>
+  <text class="mono" x="206.56" y="298.00" font-size="24" fill="#a5d6ff">'='</text>
+  <text class="mono" x="250.84" y="298.00" font-size="24" fill="#ff7b72">then</text>
+  <text class="mono" x="324.64" y="298.00" font-size="24" fill="#f0f6fc">k</text>
+  <text class="mono" x="339.40" y="298.00" font-size="24" fill="#f0f6fc">=</text>
+  <text class="mono" x="354.16" y="298.00" font-size="24" fill="#f0f6fc">k</text>
+  <text class="mono" x="368.92" y="298.00" font-size="24" fill="#f0f6fc">&lt;&lt;</text>
+  <text class="mono" x="398.44" y="298.00" font-size="24" fill="#79c0ff">6</text>
+  <text class="mono" x="413.20" y="298.00" font-size="24" fill="#f0f6fc">|</text>
+  <text class="mono" x="427.96" y="298.00" font-size="24" fill="#f0f6fc">B</text>
+  <text class="mono" x="442.72" y="298.00" font-size="24" fill="#f0f6fc">:</text>
+  <text class="mono" x="457.48" y="298.00" font-size="24" fill="#d2a8ff">find</text>
+  <text class="mono" x="516.52" y="298.00" font-size="24" fill="#f0f6fc">(</text>
+  <text class="mono" x="531.28" y="298.00" font-size="24" fill="#f0f6fc">c</text>
+  <text class="mono" x="546.04" y="298.00" font-size="24" fill="#f0f6fc">,</text>
+  <text class="mono" x="560.80" y="298.00" font-size="24" fill="#79c0ff">1</text>
+  <text class="mono" x="575.56" y="298.00" font-size="24" fill="#f0f6fc">,</text>
+  <text class="mono" x="590.32" y="298.00" font-size="24" fill="#ff7b72">true</text>
+  <text class="mono" x="649.36" y="298.00" font-size="24" fill="#f0f6fc">)</text>
+  <text class="mono" x="664.12" y="298.00" font-size="24" fill="#f0f6fc">-</text>
+  <text class="mono" x="678.88" y="298.00" font-size="24" fill="#79c0ff">1</text>
+  <text class="mono" x="708.40" y="298.00" font-size="24" fill="#f0f6fc">n</text>
+  <text class="mono" x="723.16" y="298.00" font-size="24" fill="#f0f6fc">=</text>
+  <text class="mono" x="737.92" y="298.00" font-size="24" fill="#f0f6fc">n</text>
+  <text class="mono" x="752.68" y="298.00" font-size="24" fill="#f0f6fc">+</text>
+  <text class="mono" x="767.44" y="298.00" font-size="24" fill="#79c0ff">6</text>
+  <text class="mono" x="92.00" y="356.00" font-size="24" text-anchor="end" fill="#6e7681">4</text>
+  <text class="mono" x="118.00" y="356.00" font-size="24" fill="#ff7b72">if</text>
+  <text class="mono" x="162.28" y="356.00" font-size="24" fill="#f0f6fc">n</text>
+  <text class="mono" x="177.04" y="356.00" font-size="24" fill="#f0f6fc">&gt;=</text>
+  <text class="mono" x="206.56" y="356.00" font-size="24" fill="#79c0ff">8</text>
+  <text class="mono" x="236.08" y="356.00" font-size="24" fill="#ff7b72">then</text>
+  <text class="mono" x="309.88" y="356.00" font-size="24" fill="#f0f6fc">n</text>
+  <text class="mono" x="324.64" y="356.00" font-size="24" fill="#f0f6fc">=</text>
+  <text class="mono" x="339.40" y="356.00" font-size="24" fill="#f0f6fc">n</text>
+  <text class="mono" x="354.16" y="356.00" font-size="24" fill="#f0f6fc">-</text>
+  <text class="mono" x="368.92" y="356.00" font-size="24" fill="#79c0ff">8</text>
+  <text class="mono" x="398.44" y="356.00" font-size="24" fill="#f0f6fc">o</text>
+  <text class="mono" x="413.20" y="356.00" font-size="24" fill="#f0f6fc">=</text>
+  <text class="mono" x="427.96" y="356.00" font-size="24" fill="#f0f6fc">o</text>
+  <text class="mono" x="442.72" y="356.00" font-size="24" fill="#f0f6fc">..</text>
+  <text class="mono" x="472.24" y="356.00" font-size="24" fill="#f0f6fc">string</text>
+  <text class="mono" x="560.80" y="356.00" font-size="24" fill="#f0f6fc">.</text>
+  <text class="mono" x="575.56" y="356.00" font-size="24" fill="#d2a8ff">char</text>
+  <text class="mono" x="634.60" y="356.00" font-size="24" fill="#f0f6fc">(</text>
+  <text class="mono" x="649.36" y="356.00" font-size="24" fill="#f0f6fc">k</text>
+  <text class="mono" x="664.12" y="356.00" font-size="24" fill="#f0f6fc">&gt;&gt;</text>
+  <text class="mono" x="693.64" y="356.00" font-size="24" fill="#f0f6fc">n</text>
+  <text class="mono" x="708.40" y="356.00" font-size="24" fill="#f0f6fc">&amp;</text>
+  <text class="mono" x="723.16" y="356.00" font-size="24" fill="#79c0ff">255</text>
+  <text class="mono" x="767.44" y="356.00" font-size="24" fill="#f0f6fc">)</text>
+  <text class="mono" x="782.20" y="356.00" font-size="24" fill="#ff7b72">end</text>
+  <text class="mono" x="841.24" y="356.00" font-size="24" fill="#ff7b72">end</text>
+  <text class="mono" x="900.28" y="356.00" font-size="24" fill="#ff7b72">end</text>
+  <text class="mono" x="92.00" y="414.00" font-size="24" text-anchor="end" fill="#6e7681">5</text>
+  <text class="mono" x="118.00" y="414.00" font-size="24" fill="#d2a8ff">print</text>
+  <text class="mono" x="191.80" y="414.00" font-size="24" fill="#f0f6fc">(</text>
+  <text class="mono" x="206.56" y="414.00" font-size="24" fill="#f0f6fc">o</text>
+  <text class="mono" x="221.32" y="414.00" font-size="24" fill="#f0f6fc">)</text>
+  <text class="mono" x="92.00" y="480.00" font-size="24" text-anchor="end" fill="#4493f8">~</text>
+  <text class="mono" x="92.00" y="538.00" font-size="24" text-anchor="end" fill="#4493f8">~</text>
+  <text class="mono" x="92.00" y="596.00" font-size="24" text-anchor="end" fill="#4493f8">~</text>
+  <rect x="8" y="664" width="1184" height="52" fill="#212830"/>
+  <rect x="8" y="664" width="150" height="52" fill="#3fb950"/>
+  <text class="mono" x="30.00" y="699.00" font-size="22" font-weight="700" fill="#0d1117">NORMAL</text>
+  <text class="mono" x="176.00" y="699.00" font-size="22" fill="#f0f6fc">profile.lua</text>
+  <text class="mono" x="1168.00" y="699.00" font-size="22" text-anchor="end" fill="#9198a1">lua   utf-8   1:1</text>
+  <text class="mono" x="36.00" y="756.00" font-size="22" fill="#9198a1">:!lua %</text>
+  <text class="mono" x="36.00" y="802.00" font-size="26" font-weight="700" fill="#f0f6fc">PSYberition: developer of Linux systems, Android apps, and custom tools</text>
   <rect x="4" y="4" width="1192" height="820" rx="18"
   fill="none" stroke="url(#border)" stroke-width="8"/>
-
-  <text class="mono" x="60" y="62" font-size="26" fill="#3fb950">~</text>
-  <text class="mono" x="98.0" y="62" font-size="26" fill="#4493f8">&#x276F;</text>
-  <text class="mono" x="132.0" y="62" font-size="26" fill="#f0f6fc">github-fetch</text>
-  <text class="mono" x="1140" y="60" font-size="20" text-anchor="end" fill="#9198a1">psyberition@github</text>
-  <text class="mono" x="60" y="128" font-size="24" font-weight="700" fill="#f0f6fc">psyberition</text>
-  <text class="mono" x="222.4" y="128" font-size="24" fill="#9198a1">@</text>
-  <text class="mono" x="237.1" y="128" font-size="24" font-weight="700" fill="#4493f8">github</text>
-  <line x1="60" y1="142" x2="325.7" y2="142" stroke="#9198a1" stroke-width="1.5"/>
-  <text class="mono" x="60" y="180" font-size="21" font-weight="700" fill="#4493f8">OS</text>
-  <text class="mono" x="176.2" y="180" font-size="21" fill="#9198a1">:</text>
-  <text class="mono" x="202.1" y="180" font-size="21" fill="#f0f6fc">demiArch (Arch-based)</text>
-  <text class="mono" x="60" y="212" font-size="21" font-weight="700" fill="#4493f8">WM</text>
-  <text class="mono" x="176.2" y="212" font-size="21" fill="#9198a1">:</text>
-  <text class="mono" x="202.1" y="212" font-size="21" fill="#f0f6fc">Hyprland</text>
-  <text class="mono" x="60" y="244" font-size="21" font-weight="700" fill="#4493f8">Terminal</text>
-  <text class="mono" x="176.2" y="244" font-size="21" fill="#9198a1">:</text>
-  <text class="mono" x="202.1" y="244" font-size="21" fill="#f0f6fc">Ghostty</text>
-  <text class="mono" x="60" y="276" font-size="21" font-weight="700" fill="#4493f8">Shell</text>
-  <text class="mono" x="176.2" y="276" font-size="21" fill="#9198a1">:</text>
-  <text class="mono" x="202.1" y="276" font-size="21" fill="#f0f6fc">nushell</text>
-  <text class="mono" x="60" y="308" font-size="21" font-weight="700" fill="#4493f8">Editor</text>
-  <text class="mono" x="176.2" y="308" font-size="21" fill="#9198a1">:</text>
-  <text class="mono" x="202.1" y="308" font-size="21" fill="#f0f6fc">Neovim</text>
-  <text class="mono" x="60" y="340" font-size="21" font-weight="700" fill="#4493f8">Keyboard</text>
-  <text class="mono" x="176.2" y="340" font-size="21" fill="#9198a1">:</text>
-  <text class="mono" x="202.1" y="340" font-size="21" fill="#f0f6fc">Corne (ZMK)</text>
-  <text class="mono" x="60" y="372" font-size="21" font-weight="700" fill="#4493f8">Engine</text>
-  <text class="mono" x="176.2" y="372" font-size="21" fill="#9198a1">:</text>
-  <text class="mono" x="202.1" y="372" font-size="21" fill="#f0f6fc">Godot 4</text>
-  <text class="mono" x="60" y="404" font-size="21" font-weight="700" fill="#4493f8">Langs</text>
-  <text class="mono" x="176.2" y="404" font-size="21" fill="#9198a1">:</text>
-  <text class="mono" x="202.1" y="404" font-size="21" fill="#f0f6fc">Kotlin, Shell, GDScript,</text>
-  <text class="mono" x="202.1" y="434" font-size="21" fill="#f0f6fc">Lua, JavaScript</text>
-  <rect x="60" y="470" width="32" height="24" rx="5" fill="#212830"/>
-  <rect x="100" y="470" width="32" height="24" rx="5" fill="#4493f8"/>
-  <rect x="140" y="470" width="32" height="24" rx="5" fill="#033a16"/>
-  <rect x="180" y="470" width="32" height="24" rx="5" fill="#196c2e"/>
-  <rect x="220" y="470" width="32" height="24" rx="5" fill="#2ea043"/>
-  <rect x="260" y="470" width="32" height="24" rx="5" fill="#56d364"/>
-  <rect x="300" y="470" width="32" height="24" rx="5" fill="#3fb950"/>
-  <rect x="340" y="470" width="32" height="24" rx="5" fill="#79c0ff"/>
-  <rect x="60" y="502" width="32" height="24" rx="5" fill="#196c2e"/>
-  <rect x="100" y="502" width="32" height="24" rx="5" fill="#2ea043"/>
-  <rect x="140" y="502" width="32" height="24" rx="5" fill="#56d364"/>
-  <rect x="180" y="502" width="32" height="24" rx="5" fill="#3fb950"/>
-  <rect x="220" y="502" width="32" height="24" rx="5" fill="#79c0ff"/>
-  <rect x="260" y="502" width="32" height="24" rx="5" fill="#212830"/>
-  <rect x="300" y="502" width="32" height="24" rx="5" fill="#4493f8"/>
-  <rect x="340" y="502" width="32" height="24" rx="5" fill="#033a16"/>
-
-  <text class="mono" x="60" y="590" font-size="26" fill="#3fb950">~</text>
-  <text class="mono" x="98.0" y="590" font-size="26" fill="#4493f8">&#x276F;</text>
-
-  <g clip-path="url(#reveal-name)">
-    <text class="mono" x="131.97" y="600" font-size="46" font-weight="700" fill="#f0f6fc" textLength="311.2" lengthAdjust="spacingAndGlyphs">PSYberition</text>
-  </g>
-  <g clip-path="url(#reveal-role)">
-    <text class="mono" x="131.97" y="678" font-size="24" font-weight="400" fill="#f0f6fc" textLength="856.1" lengthAdjust="spacingAndGlyphs">Developer of Linux systems, Android apps, and custom tools</text>
-  </g>
-  <g clip-path="url(#reveal-motto)">
-    <text class="mono" x="131.97" y="724" font-size="24" font-weight="700" fill="#4493f8" textLength="280.4" lengthAdjust="spacingAndGlyphs">build --dont-settle</text>
-  </g>
-  <rect class="cursor" x="0" y="0" width="17.7" height="3.5" fill="#f0f6fc"/>
 </svg>

@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="banner-dark.svg">
-    <img src="banner-light.svg" alt="PSYberition: developer of Linux systems, Android apps, and custom tools. build --dont-settle" width="100%">
+    <img src="banner-light.svg" alt="Neovim editing profile.lua, a Lua golf snippet that decodes to: PSYberition: developer of Linux systems, Android apps, and custom tools" width="100%">
   </picture>
 </p>
 
@@ -26,20 +26,6 @@ Everything below is software I wanted and couldn't find, built my way.
   else I need.
 - **Care about the details.** Tests, CI and a documented release process on the projects I
   ship.
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="demiarch-fetch-dark.svg">
-    <img src="demiarch-fetch-light.svg" alt="demiarch-fetch: psyberition@demiarch, demiArch, Arch Linux, Limine, btrfs, standard / tiling / none desktops, Hyprland, matugen, 0BSD" width="100%">
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="arcessa-fetch-dark.svg">
-    <img src="arcessa-fetch-light.svg" alt="arcessa-fetch: psyberition@arcessa, Arcessa Launcher, Android 8.0+, Kotlin, Jetpack Compose (Material 3), about 1.5 MB, GPL-3.0, github / play / fdroid builds" width="100%">
-  </picture>
-</p>
 
 <p align="center">
   <picture>
