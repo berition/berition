@@ -1,77 +1,77 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="500" viewBox="0 0 1200 500" role="img" aria-labelledby="banner-title">
-  <title id="banner-title">Neovim editing profile.lua, a Lua golf snippet that decodes to PSYberition: developer of Linux systems, Android apps, and custom tools</title>
+  <title id="banner-title">Neovim editing profile.lua, a Lua golf snippet that types out PSYberition: developer of Linux systems, Android apps, and custom tools, with a terminal below running lua profile.lua</title>
   <defs>
-    <linearGradient id="border" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#3fb950"/>
-      <stop offset="1" stop-color="#4493f8"/>
+    <linearGradient id="border" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7dcfff"/>
+      <stop offset="1" stop-color="#bac1ff"/>
     </linearGradient>
-    <clipPath id="win"><rect x="8" y="8" width="1184" height="484" rx="15"/></clipPath>
+    <clipPath id="win"><rect x="6" y="6" width="1188" height="488" rx="16"/></clipPath>
+    <clipPath id="cmdclip"><rect class="cmdclip" x="127.06" y="356" width="204.97" height="36"/></clipPath>
+    <clipPath id="outclip"><rect class="outclip" x="100.00" y="392" width="962.72" height="36"/></clipPath>
   </defs>
   <style>
     .mono { font-family: "Cartograph CF", ui-monospace, "SFMono-Regular", "DejaVu Sans Mono", Menlo, Consolas, monospace; }
-    .cursor { animation: blink 1.1s steps(1, end) infinite; }
+    .code { font-style: italic; }
+    .cmdclip { animation: typecmd 10s infinite; }
+    .outclip { animation: typeout 10s infinite; }
+    .tcur { animation: movecur 10s infinite, blink 1.1s steps(1, end) infinite; }
+    .next { animation: nextprompt 10s infinite; }
+    @keyframes typecmd {
+      0%, 6% { width: 0px; animation-timing-function: steps(15, end); }
+      20%, 99.9% { width: 204.97px; }
+      100% { width: 0px; }
+    }
+    @keyframes typeout {
+      0%, 26% { width: 0px; animation-timing-function: steps(71, end); }
+      58%, 99.9% { width: 962.72px; }
+      100% { width: 0px; }
+    }
+    @keyframes movecur {
+      0%, 6% { transform: translate(127.06px, 360.00px); animation-timing-function: steps(15, end); }
+      20%, 25.9% { transform: translate(330.03px, 360.00px); }
+      26% { transform: translate(100.00px, 396.00px); animation-timing-function: steps(71, end); }
+      58%, 61.9% { transform: translate(1060.72px, 396.00px); }
+      62%, 99.9% { transform: translate(127.06px, 432.00px); }
+      100% { transform: translate(127.06px, 360.00px); }
+    }
+    @keyframes nextprompt {
+      0%, 61.9% { opacity: 0; }
+      62%, 99.9% { opacity: 1; }
+      100% { opacity: 0; }
+    }
     @keyframes blink { 0%, 54% { opacity: 1; } 55%, 100% { opacity: 0; } }
-    @media (prefers-reduced-motion: reduce) { .cursor { animation: none; opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) {
+      .cmdclip, .outclip, .tcur, .next { animation: none; }
+      .tcur { opacity: 1; transform: translate(127.06px, 432.00px); }
+    }
   </style>
-
-  <rect width="1200" height="500" rx="22" fill="#151b23"/>
+  <rect width="1200" height="500" rx="20" fill="#12131c"/>
   <g clip-path="url(#win)">
-    <rect x="8" y="8" width="1184" height="52" fill="#212830"/>
-    <rect x="28" y="16" width="175.89" height="36" rx="8" fill="#151b23"/>
+    <rect x="6" y="340" width="1188" height="154" fill="#0e0f16"/>
+    <rect x="6" y="340" width="1188" height="2" fill="#2a2c3a"/>
+    <rect x="6" y="126" width="1188" height="34" fill="#1e1f29"/>
+    <rect x="16" y="292" width="1168" height="36" rx="10" fill="#292934"/>
   </g>
-  <text class="mono" x="41.53" y="42.00" font-size="22" font-weight="700" fill="#f0f6fc">profile.lua</text>
-  <text class="mono" x="1164.00" y="42.00" font-size="22" text-anchor="end" fill="#9198a1">nvim</text>
-  <text class="mono" x="96.00" y="104.00" font-size="28" font-weight="700" text-anchor="end" fill="#f0f6fc">1</text>
-  <text class="mono" x="124.00" y="104.00" font-size="28" fill="#d2a8ff">print</text>
-  <text class="mono" x="210.10" y="104.00" font-size="28" fill="#f0f6fc">(((</text>
-  <text class="mono" x="261.76" y="104.00" font-size="28" fill="#a5d6ff">'RV]gftlxnpp=$ifxhptqgu$tg&quot;Omsvz#w~tvh\z</text>
-  <g class="cursor">
-    <rect x="124.00" y="77.00" width="17.22" height="36" fill="#f0f6fc"/>
-  <text class="mono" x="124.00" y="104.00" font-size="28" fill="#151b23">p</text>
-  </g>
-  <text class="mono" x="96.00" y="152.00" font-size="28" text-anchor="end" fill="#6e7681">1</text>
-  <text class="mono" x="124.00" y="152.00" font-size="28" fill="#a5d6ff">qx-&quot;Drisqlh%brsw1!cqh%dwvxtn&quot;wstmu'</text>
-  <text class="mono" x="726.70" y="152.00" font-size="28" fill="#f0f6fc">):</text>
-  <text class="mono" x="761.14" y="152.00" font-size="28" fill="#d2a8ff">gsub</text>
-  <text class="mono" x="830.02" y="152.00" font-size="28" fill="#f0f6fc">(</text>
-  <text class="mono" x="847.24" y="152.00" font-size="28" fill="#a5d6ff">'()(.)'</text>
-  <text class="mono" x="967.78" y="152.00" font-size="28" fill="#f0f6fc">,</text>
-  <text class="mono" x="96.00" y="200.00" font-size="28" text-anchor="end" fill="#6e7681">2</text>
-  <text class="mono" x="124.00" y="200.00" font-size="28" fill="#ff7b72">function</text>
-  <text class="mono" x="261.76" y="200.00" font-size="28" fill="#f0f6fc">(</text>
-  <text class="mono" x="278.98" y="200.00" font-size="28" fill="#f0f6fc">i</text>
-  <text class="mono" x="296.20" y="200.00" font-size="28" fill="#f0f6fc">,</text>
-  <text class="mono" x="313.42" y="200.00" font-size="28" fill="#f0f6fc">c</text>
-  <text class="mono" x="330.64" y="200.00" font-size="28" fill="#f0f6fc">)</text>
-  <text class="mono" x="347.86" y="200.00" font-size="28" fill="#ff7b72">return</text>
-  <text class="mono" x="468.40" y="200.00" font-size="28" fill="#f0f6fc">c</text>
-  <text class="mono" x="485.62" y="200.00" font-size="28" fill="#f0f6fc">.</text>
-  <text class="mono" x="502.84" y="200.00" font-size="28" fill="#d2a8ff">char</text>
-  <text class="mono" x="571.72" y="200.00" font-size="28" fill="#f0f6fc">(</text>
-  <text class="mono" x="588.94" y="200.00" font-size="28" fill="#f0f6fc">c</text>
-  <text class="mono" x="606.16" y="200.00" font-size="28" fill="#f0f6fc">:</text>
-  <text class="mono" x="623.38" y="200.00" font-size="28" fill="#d2a8ff">byte</text>
-  <text class="mono" x="692.26" y="200.00" font-size="28" fill="#f0f6fc">()</text>
-  <text class="mono" x="726.70" y="200.00" font-size="28" fill="#f0f6fc">-</text>
-  <text class="mono" x="743.92" y="200.00" font-size="28" fill="#f0f6fc">i</text>
-  <text class="mono" x="761.14" y="200.00" font-size="28" fill="#f0f6fc">%</text>
-  <text class="mono" x="778.36" y="200.00" font-size="28" fill="#79c0ff">5</text>
-  <text class="mono" x="795.58" y="200.00" font-size="28" fill="#f0f6fc">-</text>
-  <text class="mono" x="812.80" y="200.00" font-size="28" fill="#79c0ff">1</text>
-  <text class="mono" x="830.02" y="200.00" font-size="28" fill="#f0f6fc">)</text>
-  <text class="mono" x="847.24" y="200.00" font-size="28" fill="#ff7b72">end</text>
-  <text class="mono" x="898.90" y="200.00" font-size="28" fill="#f0f6fc">)))</text>
-  <text class="mono" x="96.00" y="248.00" font-size="28" text-anchor="end" fill="#4493f8">~</text>
-  <text class="mono" x="96.00" y="296.00" font-size="28" text-anchor="end" fill="#4493f8">~</text>
-  <g clip-path="url(#win)">
-    <rect x="8" y="318" width="1184" height="46" fill="#212830"/>
-    <rect x="8" y="318" width="148" height="46" fill="#3fb950"/>
-  </g>
-  <text class="mono" x="32.00" y="349.00" font-size="21" font-weight="700" fill="#0d1117">NORMAL</text>
-  <text class="mono" x="168.00" y="349.00" font-size="21" fill="#f0f6fc">profile.lua</text>
-  <text class="mono" x="1164.00" y="349.00" font-size="21" text-anchor="end" fill="#9198a1">lua   utf-8   1:1</text>
-  <text class="mono" x="56.00" y="408.00" font-size="22" fill="#9198a1">:luafile %</text>
-  <text class="mono" x="56.00" y="458.00" font-size="25" fill="#f0f6fc"><tspan font-weight="700" fill="#4493f8">PSYberition</tspan>: developer of Linux systems, Android apps, and custom tools</text>
-  <rect x="4" y="4" width="1192" height="492" rx="18"
-  fill="none" stroke="url(#border)" stroke-width="8"/>
+  <text class="mono" x="74" y="50" font-size="22" text-anchor="end" fill="#c5c4dd">3</text>
+  <text class="mono" x="74" y="84" font-size="22" text-anchor="end" fill="#c5c4dd">2</text>
+  <text class="mono" x="74" y="118" font-size="22" text-anchor="end" fill="#c5c4dd">1</text>
+  <text class="mono" x="74" y="152" font-size="22" text-anchor="end" fill="#c5c4dd" font-weight="700">4</text>
+  <text class="mono" x="74" y="186" font-size="22" text-anchor="end" fill="#8f8fa6">~</text>
+  <text class="mono" x="74" y="220" font-size="22" text-anchor="end" fill="#8f8fa6">~</text>
+  <text class="mono" x="74" y="254" font-size="22" text-anchor="end" fill="#8f8fa6">~</text>
+  <text class="mono code" x="100" y="50" font-size="22" xml:space="preserve"><tspan fill="#8d70c2">for</tspan><tspan fill="#e3e1ef"> </tspan><tspan fill="#bb4040">c</tspan><tspan fill="#e3e1ef"> </tspan><tspan fill="#8d70c2">in</tspan><tspan fill="#e3e1ef">((</tspan><tspan fill="#99c575">'</tspan><tspan fill="#99c575">RV]gftlxnpp=$ifxhptqgu$tg"Omsvz#w~tvh\z</tspan></text>
+  <text class="mono code" x="100" y="84" font-size="22" xml:space="preserve"><tspan fill="#99c575">qx-"Drisqlh%brsw1!cqh%dwvxtn"wstmu</tspan><tspan fill="#99c575">'</tspan><tspan fill="#e3e1ef">)</tspan><tspan fill="#92cfee">:</tspan><tspan fill="#a88bde">gsub</tspan><tspan fill="#e3e1ef">(</tspan><tspan fill="#99c575">'()(.)'</tspan><tspan fill="#92cfee">,</tspan></text>
+  <text class="mono code" x="100" y="118" font-size="22" xml:space="preserve"><tspan fill="#e3e1ef">  </tspan><tspan fill="#8d70c2">function</tspan><tspan fill="#e3e1ef">(</tspan><tspan fill="#e3e1ef">i</tspan><tspan fill="#92cfee">,</tspan><tspan fill="#e3e1ef">c</tspan><tspan fill="#e3e1ef">)</tspan><tspan fill="#8d70c2">return</tspan><tspan fill="#e3e1ef"> </tspan><tspan fill="#bb4040">c</tspan><tspan fill="#92cfee">.</tspan><tspan fill="#2fbbdb">char</tspan><tspan fill="#e3e1ef">(</tspan><tspan fill="#bb4040">c</tspan><tspan fill="#92cfee">:</tspan><tspan fill="#a88bde">byte</tspan><tspan fill="#e3e1ef">()</tspan><tspan fill="#e3e1ef">-</tspan><tspan fill="#bb4040">i</tspan><tspan fill="#e3e1ef">%</tspan><tspan fill="#f09d6f">5</tspan><tspan fill="#e3e1ef">-</tspan><tspan fill="#f09d6f">1</tspan><tspan fill="#e3e1ef">)</tspan><tspan fill="#8d70c2">end</tspan><tspan fill="#e3e1ef">)</tspan><tspan fill="#92cfee">..</tspan><tspan fill="#99c575">'\n'</tspan><tspan fill="#e3e1ef">)</tspan><tspan fill="#92cfee">:</tspan><tspan fill="#a88bde">gmatch</tspan><tspan fill="#99c575">'.'</tspan><tspan fill="#8d70c2">do</tspan></text>
+  <text class="mono code" x="100" y="152" font-size="22" xml:space="preserve"><tspan fill="#2fbbdb">io</tspan><tspan fill="#92cfee">.</tspan><tspan fill="#a88bde">write</tspan><tspan fill="#e3e1ef">(</tspan><tspan fill="#bb4040">c</tspan><tspan fill="#e3e1ef">)</tspan><tspan fill="#2fbbdb">io</tspan><tspan fill="#92cfee">.</tspan><tspan fill="#a88bde">flush</tspan><tspan fill="#e3e1ef">()</tspan><tspan fill="#8d70c2">local</tspan><tspan fill="#e3e1ef"> </tspan><tspan fill="#bb4040">t</tspan><tspan fill="#e3e1ef">=</tspan><tspan fill="#2fbbdb">os</tspan><tspan fill="#92cfee">.</tspan><tspan fill="#a88bde">clock</tspan><tspan fill="#e3e1ef">()</tspan><tspan fill="#8d70c2">repeat</tspan><tspan fill="#e3e1ef"> </tspan><tspan fill="#8d70c2">until</tspan><tspan fill="#e3e1ef"> </tspan><tspan fill="#2fbbdb">os</tspan><tspan fill="#92cfee">.</tspan><tspan fill="#a88bde">clock</tspan><tspan fill="#e3e1ef">()</tspan><tspan fill="#e3e1ef">&gt;</tspan><tspan fill="#bb4040">t</tspan><tspan fill="#e3e1ef">+</tspan><tspan fill="#f09d6f">.04</tspan><tspan fill="#e3e1ef"> </tspan><tspan fill="#8d70c2">end</tspan></text>
+  <rect x="1060.72" y="128" width="13.53" height="32" fill="#76d1ff"/>
+  <text class="mono code" x="1060.72" y="152" font-size="22" fill="#12131c">d</text>
+  <text class="mono" x="32" y="317" font-size="21" fill="#e3e1ef">profile.lua</text>
+  <text class="mono" x="1048" y="317" font-size="21" text-anchor="end" fill="#e3e1ef">4,72</text>
+  <text class="mono" x="1164" y="317" font-size="21" text-anchor="end" fill="#e3e1ef">All</text>
+  <text class="mono" x="100" y="382" font-size="22" fill="#99c575" xml:space="preserve">$ </text>
+  <text class="mono" x="127.06" y="382" font-size="22" fill="#e3e1ef" clip-path="url(#cmdclip)" xml:space="preserve">lua profile.lua</text>
+  <text class="mono" x="100.00" y="418" font-size="22" fill="#e3e1ef" clip-path="url(#outclip)" xml:space="preserve">PSYberition: developer of Linux systems, Android apps, and custom tools</text>
+  <g class="next"><text class="mono" x="100" y="454" font-size="22" fill="#99c575" xml:space="preserve">$ </text></g>
+  <rect class="tcur" x="0" y="0" width="13.53" height="30" fill="#76d1ff" opacity="0.9"/>
+  <rect x="3" y="3" width="1194" height="494" rx="17" fill="none" stroke="url(#border)" stroke-width="5"/>
 </svg>

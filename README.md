@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="banner-dark.svg">
-    <img src="banner-light.svg" alt="Neovim editing profile.lua, a Lua golf snippet that decodes to: PSYberition: developer of Linux systems, Android apps, and custom tools" width="100%">
+    <img src="banner-light.svg" alt="Neovim editing profile.lua, a Lua golf snippet, with a terminal below running lua profile.lua that types out: PSYberition: developer of Linux systems, Android apps, and custom tools" width="100%">
   </picture>
 </p>
 
